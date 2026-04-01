@@ -1,0 +1,10 @@
+# Compiled class file
+*.class
+
+# Maven
+target/
+
+# IDE files 
+.vscode/
+.idea/
+*.iml
